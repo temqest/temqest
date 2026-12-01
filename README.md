@@ -31,6 +31,13 @@ Capstone flagship: municipal maternal healthcare EMR PWA for rural health units 
 - In-browser **Targeted Early Warning Score (TEWS)** triage CDSS computing maternal risk scores in **under 1 ms** offline.
 - PIN-gated referral handover gateways compliant with Philippine **DOH 28-year** maternal record retention standards.
 
+### ⛈️ [Rawi](https://github.com/temqest/Rawis) — *Creator & Lead Systems Engineer* `(2026)`
+Regional storm & cascading utility outage intelligence map for **Region V (Bicol)** and **Naga City's 27 barangays**.
+- Deterministic **cascading dependency engine** (`Power → Water Pumping & Telecom Backup`) in TypeScript, modeling wind/rain hazards, feeder exposure, and time-lagged cell/OLT battery exhaustion.
+- Interactive **Storm Track Simulator** with custom typhoon waypoints, radial wind-field decay, live **"What-If" Mitigation** sliders, and **Crew Dispatch** grouping by electric coop & feeder.
+- Idempotent **Open-Meteo** ingestion worker using canonical `SHA-256` payload hashing, `90-minute` freshness SLAs, and one-click **CSV / Markdown SitRep** exports.
+- `60fps` **Mapbox GL JS** `feature-state` choropleth (with automatic SVG fallback), **PostGIS** spatial persistence, and Zod-validated **Gemini** operational briefings.
+
 ### ⚖️ RTC Clearance Express — *Lead Full-Stack Developer* `(2026)`
 Civic tech prototype for the **Regional Trial Court, Hall of Justice, Iriga City**.
 - Digitized counter filing with a 4-step citizen self-registration portal, reducing lobby intake from hours to **~3 minutes**.
